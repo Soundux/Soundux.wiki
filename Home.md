@@ -1,1 +1,1 @@
-Welcome to the Soundboard wiki!
+Welcome to the Soundux wiki!
