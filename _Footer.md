@@ -1,1 +1,1 @@
-Also visit [our FAQ](https://soundux.rocks/faq/)
+Also visit [our FAQ](https://soundux.rocks/faq/). If you have a question you can [join our Discord](https://discord.gg/4HwSGN4Ec2)
