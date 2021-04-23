@@ -7,6 +7,10 @@ When reporting bugs please make sure you start Soundux with the debug flag. Here
 ```sh
 SOUNDUX_DEBUG=1 soundux
 ```
+If you are using the Flatpak version run this instead:
+```sh
+SOUNDUX_DEBUG=1 flatpak run io.github.Soundux
+```
 
 ## Windows
 
