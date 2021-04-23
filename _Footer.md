@@ -1,0 +1,1 @@
+Also visit [our FAQ](https://soundux.rocks/faq/)
