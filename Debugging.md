@@ -22,6 +22,6 @@ C:\Program Files (x86)\Soundux\soundux.exe
 
 ### CMD
 ```cmd
-export SOUNDUX_DEBUG=1
+set SOUNDUX_DEBUG=1
 C:\Program Files (x86)\Soundux\soundux.exe
 ```
