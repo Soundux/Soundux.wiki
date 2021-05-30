@@ -11,6 +11,10 @@ If you are using the Flatpak version run this instead:
 ```sh
 SOUNDUX_DEBUG=1 flatpak run io.github.Soundux
 ```
+If you are using the DEB version run this instead:
+```sh
+SOUNDUX_DEBUG=1 /opt/soundux/soundux
+```
 
 ## Windows
 
