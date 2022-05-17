@@ -21,11 +21,11 @@ SOUNDUX_DEBUG=1 /opt/soundux/soundux
 ### PowerShell
 ```ps1
 $env:SOUNDUX_DEBUG = '1'
-C:\Program Files (x86)\Soundux\soundux.exe
+& 'C:\Program Files (x86)\Soundux\soundux.exe'
 ```
 
 ### CMD
 ```cmd
 set SOUNDUX_DEBUG=1
-C:\Program Files (x86)\Soundux\soundux.exe
+"C:\Program Files (x86)\Soundux\soundux.exe"
 ```
